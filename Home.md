@@ -1,1 +1,2 @@
-Welcome to the MinimapAPI wiki!
+This is the wiki/documentation for MinimapAPI.
+
