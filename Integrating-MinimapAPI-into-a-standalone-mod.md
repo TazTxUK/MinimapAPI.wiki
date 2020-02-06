@@ -1,9 +1,9 @@
-# 1. Copy the files from this git into your mod
+## 1. Copy the files from this git into your mod
 
 (Excluding the top most main.lua)
 This should be so that the resources folder of MinimapAPI is in the top directory of your mod, with metadata.xml.
 
-# 2. Require MinimapAPI in your main.lua
+## 2. Require MinimapAPI in your main.lua
 
 Using the following code:
 ```lua
@@ -13,7 +13,7 @@ if require("scripts.minimapapi.init") then
 end
 ```
 
-# 3. Set the version of MinimapAPI
+## 3. Set the version of MinimapAPI
 
 This API is built so that multiple mods can have it built in and everything still works. But only one version will load in, and you should only change crucial MinimapAPI functions if your version loaded in.
 
@@ -22,7 +22,7 @@ The file scripts/minimapapi/version.lua contains a string pertaining to the curr
 MinimapAPI.Version = "myCoolMod"
 ```
 
-# 4. (Optional) If your mod has save data
+## 4. (Optional) If your mod has save data
 
 Stop MinimapAPI from writing to your save with the following:
 ```lua
