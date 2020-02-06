@@ -1,10 +1,9 @@
 This is the wiki/documentation for MinimapAPI.
 
 * Rooms
-  * Adding Rooms
-  * Removing Rooms
-  * Getting Rooms
-* Player Position
-
-* Config Documentation
-* Data Tables
+  * [Adding Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Add-Rooms)
+  * [Removing Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Remove-Rooms)
+  * [Getting Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Getting-Rooms)
+* [Player Position](https://github.com/TazTxUK/MinimapAPI/wiki/Player-Position)
+* [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
+* [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
