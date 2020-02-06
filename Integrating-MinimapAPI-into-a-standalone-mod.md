@@ -1,6 +1,6 @@
 ## 1. Copy the files from this git into your mod
 
-(Excluding the top most main.lua)
+(Excluding the top most main.lua, README.md and .gitignore)
 This should be so that the resources folder of MinimapAPI is in the top directory of your mod, with metadata.xml.
 
 ## 2. Require MinimapAPI in your main.lua
