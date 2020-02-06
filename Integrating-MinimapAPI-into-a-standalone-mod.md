@@ -60,7 +60,7 @@ mySuperCoolMod:AddCallback(
 
 ```
 
-##5. Credit your bois
+## 5. Credit your bois
 We can't force you, but it'd be nice if you did.
 
 _- Taz and Wofsauge_
