@@ -1,4 +1,3 @@
-### Adding a room to the minimap
 ```lua
 MinimapAPI:AddRoom{
 	ID = --any value. This is used to identify your room later.
@@ -24,18 +23,4 @@ Adding a room with no display flags or descriptor will render it completely hidd
 Position is not bounded, and can be any number. (Decimal, negative, massive)
 The API is not strict about types, so try not to put a number into the PermanentIcons or something like that.
 
-For what icon IDs you can use, see the Data section below.
-
-### Removing a room from the minimap
-
-```lua
-MinimapAPI:RemoveRoom(Vector position)
-```
-
-Removes the room from the minimap at the position given.
-
-```lua
-MinimapAPI:RemoveRoomByID(id)
-```
-
-Removes all rooms from the minimap with the ID given.
+For what icon IDs you can use, see the Data section.
