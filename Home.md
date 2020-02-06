@@ -7,3 +7,5 @@ This is the wiki/documentation for MinimapAPI.
 * [Player Position](https://github.com/TazTxUK/MinimapAPI/wiki/Player-Position)
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
+
+[For integrating MinimapAPI into a standalone mod](https://github.com/TazTxUK/MinimapAPI/wiki/Integrating-MinimapAPI-into-a-standalone-mod)
