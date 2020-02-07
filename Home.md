@@ -1,4 +1,5 @@
 This is the wiki/documentation for MinimapAPI.
+IT IS NOT FINISHED.
 
 * Rooms
   * [Adding Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Add-Rooms)
