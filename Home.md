@@ -6,6 +6,7 @@ IT IS NOT FINISHED.
   * [Removing Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Remove-Rooms)
   * [Getting Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Getting-Rooms)
 * [Player Position](https://github.com/TazTxUK/MinimapAPI/wiki/Player-Position)
+* [Adding Pickups and Icons](https://github.com/TazTxUK/MinimapAPI/wiki/Adding-Pickups-and-Icons)
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
 
