@@ -27,7 +27,7 @@ For what icon IDs you can use, see the Data section.
 
 **Note:**
 
-If you want to guarantee a unique ID, make a table.
+If you want to guarantee a unique ID, make it a table.
 
 **Example:**
 ```lua
