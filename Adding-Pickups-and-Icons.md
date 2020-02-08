@@ -25,7 +25,7 @@ Adds a custom pickup to the pickup list. The API will automatically detect any p
 * subtype is the subtype of the pickup. If nil or -1, all subtypes are accepted.
 * function is a function that takes the pickup as an argument and returns true if it can be displayed on the map, false otherwise. (Useful for pickups that have been collected but still exist) If nil, then the pickup will always be accepted if it matches the type, variant and subtype.
 * IconGroup (typically a string, but can be any value). If two or more icons are of the same icon group, and both want to be displayed, only the one with the highest priority will be shown. (For a list, see IconGroups under Data)
-* Priority is a number. Icons with higher priorities will be displayed over other icons. Default = 11000
+* Priority is a number. Icons with higher priorities will be displayed over other icons. Default = 13000
 
 ### Adding Custom Icons
 
