@@ -25,6 +25,10 @@ The API is not strict about types, so try not to put a number into the Permanent
 
 For what icon IDs you can use, see the Data section.
 
+**Note:**
+
+If you want to guarantee a unique ID, make a table.
+
 **Example:**
 ```lua
 MinimapAPI:AddRoom{ID=50000,Position=Vector(6,3),Shape=RoomShape.ROOMSHAPE_2x1,PermanentIcons={"TreasureRoom"},DisplayFlags=5}
