@@ -23,9 +23,9 @@ MinimapAPI:AddRoom takes a table, with the keys as listed above.
 Returns the room added which is a table containing all of the keys above, except for AllowRoomOverlap
 (The argument table and the table returned are not the same)
 
-Adding a room with no display flags or descriptor will render it completely hidden.
-Position is not bounded, and can be any number. (Decimal, negative, massive)
-The API is not strict about types, so try not to put a number into the PermanentIcons or something like that.
+Adding a room with no display flags will render it completely hidden until the player is adjacent to it.
+Position is not bounded, and can be any number; (Decimal, negative, massive) but be warned that rooms that are not aligned with each other are not detected as adjacent.
+The API is not strict about types (yet), so try not to put a number into the PermanentIcons or something like that.
 
 For what icon IDs you can use, see the Data section.
 
