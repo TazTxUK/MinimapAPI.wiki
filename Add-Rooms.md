@@ -8,7 +8,7 @@ MinimapAPI:AddRoom{
 	LockedIcons = --A list of strings like above, but this is only shown when the player does not know the room's type (eg locked shop, dice room)
 	ItemIcons = --A list of icon IDs that display on the map (eg keys and hearts). This will be overridden once the player enters this room.
 	DisplayFlags = --The display flags for the room. Matches the format of RoomDescriptor.DisplayFlags. 
-        AdjacentDisplayFlags = The display flags that this room will take on if seen from an adjacent room. This is usually 0 for secret rooms, 3 for locked rooms and 5 for all others.
+        AdjacentDisplayFlags = --The display flags that this room will take on if seen from an adjacent room. This is usually 0 for secret rooms, 3 for locked rooms and 5 for all others.
         Hidden = --This room is secret. It will not be revealed by the compass or the treasure map, and it WILL be revealed by the blue map.
 	Clear = --The clear boolean for the room.
         Visited = --Whether the room has been visited or not. This will be set to true as soon as the player's map position is in line with this room.
