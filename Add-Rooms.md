@@ -12,8 +12,9 @@ MinimapAPI:AddRoom{
         Hidden = --This room is secret. It will not be revealed by the compass or the treasure map, and it WILL be revealed by the blue map.
 	Clear = --The clear boolean for the room.
         Visited = --Whether the room has been visited or not. This will be set to true as soon as the player's map position is in line with this room.
-	Color = --optional. a Color object that is applied when this room is rendered on the map.
-	Descriptor = --optional. a RoomDescriptor object if you are attaching a vanilla room to this table. Setting this will cause this room's display flags and clear boolean to be taken from this RoomDescriptor.
+	Color = --a Color object that is applied when this room is rendered on the map.
+	Descriptor = --a RoomDescriptor object if you are attaching a vanilla room to this table. Setting this will cause this room's display flags and clear boolean to be taken from this RoomDescriptor.
+        NoUpdate = --a boolean. If true, then this room's minimap appearance will never be changed by the API itself, meaning its display flags, clear status, visited status and pickup icons will have to be updated externally.
 
 	AllowRoomOverlap = --optional. The API will automatically remove a room if you add this in the same position, setting this to true will disable this functionality.
 }
