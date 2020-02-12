@@ -22,20 +22,12 @@ Returns true if this room has been visited before
 ```lua
 room:GetDisplayFlags()
 ```
-**DEPRECATED**, use `room.DisplayFlags` instead
 Returns the room's display flags.
 
 ```lua
 room:IsClear()
 ```
-**DEPRECATED**, use `room.Clear` instead
 Returns the room's clear status.
-
-```lua
-room:SetDisplayFlags()
-```
-**DEPRECATED**, use `room.DisplayFlags` instead
-Sets the room's display flags.
 
 ## Positional
 
