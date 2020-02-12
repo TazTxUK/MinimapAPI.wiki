@@ -1,6 +1,6 @@
 This is the wiki/documentation for MinimapAPI.
 
-The wiki is only correct if you have the latest version of MinimapAPI from GitHub (not the workshop!).
+The wiki is only correct if you have the latest version of MinimapAPI from GitHub (not the workshop!)
 
 IT IS NOT FINISHED.
 
