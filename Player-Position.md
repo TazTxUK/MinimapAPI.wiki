@@ -3,6 +3,10 @@ MinimapAPI:SetPlayerPosition(Vector position)
 ```
 Sets the player's position on the minimap
 
+**WARNING!**
+
+If there are pickups in the room, the API will apply the pickups' icons to whatever room this position corresponds to. It is recommended you apply any room transitions on the same frame as using this function.
+
 ```lua
 MinimapAPI:GetPlayerPosition()
 ```
