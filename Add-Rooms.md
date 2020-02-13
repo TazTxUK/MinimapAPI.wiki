@@ -4,6 +4,7 @@ MinimapAPI:AddRoom{
 	Position = --a vector representing the position of the room on the minimap.
 	Shape = --a RoomShape enum value that represents the sprite on the minimap and where icons will be placed.
         --Anything below is optional
+        Type = --A RoomType enum value. Optional, but recommended if you want the room to work as expected with minimap revealing items.
 	PermanentIcons = --A list of strings, where each string is the icon ID representing the room's type.
 	LockedIcons = --A list of strings like above, but this is only shown when the player does not know the room's type (eg locked shop, dice room)
 	ItemIcons = --A list of icon IDs that display on the map (eg keys and hearts). This will be overridden once the player enters this room.
