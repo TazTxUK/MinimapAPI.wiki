@@ -80,12 +80,12 @@ Finally, you must set adjacent coords for the room
 * **RoomShapeDoorCoords** is a list of adjacent room vectors but with the index of the corresponding DoorSlot **+ 1**
 * **RoomShapeDoorSlots** contains a list of DoorSlots that this room can have.
 
-I recommend copying these vectors from existing room types.
+You can copy these if your shape matches that of an existing shape, but for this example I'm going to add a room type which can **only be entered from the north side.**
 
 ```lua
-MinimapAPI.RoomShapeAdjacentCoords["mycustomshape"] = MinimapAPI.RoomShapeAdjacentCoords[RoomShape.ROOMSHAPE_1x1]
-MinimapAPI.RoomShapeDoorCoords["mycustomshape"] = MinimapAPI.RoomShapeDoorCoords[RoomShape.ROOMSHAPE_1x1]
-MinimapAPI.RoomShapeDoorSlots["mycustomshape"] = MinimapAPI.RoomShapeDoorSlots[RoomShape.ROOMSHAPE_1x1]
+MinimapAPI.RoomShapeAdjacentCoords["mycustomshape"] = {Vector(0,-1)}
+MinimapAPI.RoomShapeDoorCoords["mycustomshape"] = {[DoorSlot.UP0+1] = Vector(0,-1)}
+MinimapAPI.RoomShapeDoorSlots["mycustomshape"] = {DoorSlot.UP0}
 ```
 **The room shape should now be implemented.**
 
