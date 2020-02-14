@@ -2,6 +2,8 @@ While custom room shapes aren't technically part of the API yet, they can still 
 
 First, you must create the room's sprites and animations. There should be two sprites (small map and large map) for each state: **Unvisited**, **Semivisited** (Left room without clearing it), **Visited** and **Current**. If your room matches the size of any other room (eg 2x1), make sure that the crop x and crop y match the size of the base room (this is important for bounded map culling).
 
+For examples on spriting rooms, see **gfx/ui/minimap1.png** in the game's resources, and **gfx/ui/minimapapi/custom_minimap1.png** in MinimapAPI's mod folder.
+
 Once that has been created, create the sprite in lua:
 ```lua
 local custommapsmall = Sprite()
