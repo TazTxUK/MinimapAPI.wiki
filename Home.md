@@ -12,7 +12,7 @@ IT IS NOT FINISHED.
   * Room Structure
 * [Player Position](https://github.com/TazTxUK/MinimapAPI/wiki/Player-Position)
 * [Useful Map Functions](https://github.com/TazTxUK/MinimapAPI/wiki/Useful-Map-Positional-Functions)
-* [Custom room shapes](https://github.com/TazTxUK/MinimapAPI/wiki/Custom-Room-Shapes)
+* [Custom Room Shapes](https://github.com/TazTxUK/MinimapAPI/wiki/Custom-Room-Shapes)
 * [Adding Pickups and Icons](https://github.com/TazTxUK/MinimapAPI/wiki/Adding-Pickups-and-Icons)
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
