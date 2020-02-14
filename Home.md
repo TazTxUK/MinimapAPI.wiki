@@ -16,4 +16,6 @@ IT IS NOT FINISHED.
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
 
+[For adding custom room shapes](https://github.com/TazTxUK/MinimapAPI/wiki/Custom-Room-Shapes)
+
 [For integrating MinimapAPI into a standalone mod](https://github.com/TazTxUK/MinimapAPI/wiki/Integrating-MinimapAPI-into-a-standalone-mod)
