@@ -85,3 +85,9 @@ MinimapAPI.RoomShapeAdjacentCoords["mycustomshape"] = MinimapAPI.RoomShapeAdjace
 MinimapAPI.RoomShapeDoorCoords["mycustomshape"] = MinimapAPI.RoomShapeDoorCoords[RoomShape.ROOMSHAPE_1x1]
 MinimapAPI.RoomShapeDoorSlots["mycustomshape"] = MinimapAPI.RoomShapeDoorSlots[RoomShape.ROOMSHAPE_1x1]
 ```
+**The room shape should now be implemented.**
+
+To add it onto a room, simply put your ID into the Shape index of the table in AddRoom:
+```lua
+MinimapAPI:AddRoom{Shape="mycustomshape"}
+```
