@@ -2,6 +2,8 @@
 
 (Excluding the top most main.lua, README.md and .gitignore)
 
+We recommend making a fork or cloning if you're going to modify code.
+
 This should be so that the resources folder of MinimapAPI is in the top directory of your mod, with metadata.xml.
 
 ## 2. Require MinimapAPI in your main.lua
