@@ -2,8 +2,6 @@ This is the wiki/documentation for MinimapAPI.
 
 The wiki is only correct if you have the latest version of MinimapAPI from GitHub (not the workshop!)
 
-IT IS NOT FINISHED. (When will it be?)
-
 * Rooms
   * [Adding Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Add-Rooms)
   * [Removing Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Remove-Rooms)
