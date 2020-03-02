@@ -17,7 +17,7 @@ MinimapAPI:AddPickup{
 
 Adds a custom pickup to the pickup list. The API will automatically detect any pickup with the attributes given above in the current room and display the associated IconID on the minimap.
 
-**The ID of the pickup MUST be unique!**
+**The ID of the pickup MUST be unique, or else it will replace the existing one!!!**
 
 * ID is any value that is used to identify this pickup.
 * Icon is the id of any icon that is used to display the pickup on the minimap (See `MinimapAPI.AddIcon` and IconIDs section under Data)
