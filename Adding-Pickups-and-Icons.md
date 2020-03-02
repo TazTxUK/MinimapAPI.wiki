@@ -19,7 +19,7 @@ Adds a custom pickup to the pickup list. The API will automatically detect any p
 
 **The ID of the pickup MUST be unique, or else it will replace the existing one!!!**
 
-* ID is any value that is used to identify this pickup.
+* ID is any value that is used to uniquely identify this pickup.
 * Icon is the id of any icon that is used to display the pickup on the minimap (See `MinimapAPI.AddIcon` and IconIDs section under Data)
   * Icon can also be a table of the form `{sprite=...,anim=...,frame=...,Color=(optional)...}`. This will add the icon to the list and apply it to the pickup straight away. If sprite isn't provided, the default small minimap sprite will be used instead. If anim and frame aren't provided, the API will not perform any functions on the sprite, requiring you to animate it. Color is multiplied onto the sprite, and is optional.
 * EntityType is the type of the pickup.
@@ -35,7 +35,7 @@ Adds a custom pickup to the pickup list. The API will automatically detect any p
 MinimapAPI:AddIcon(id, Sprite, string animationName, number frame, (optional) Color color)
 ```
 * Adds a custom icon to the icon list, using the above parameters.
-* id is for identifying this icon. You would input this into the Icon parameter of `MinimapAPI:AddPickup`.
+* id is for identifying this icon. You would input this into the Icon parameter of `MinimapAPI:AddPickup`. **The ID must be unique!**
 * If Sprite isn't provided, MinimapAPI will use the small minimap sprite.
 * If animationName and frame aren't provided, the API will not perform any functions on Sprite, requiring you to animate it.
 * If frame isn't provided, 0 is used as the default.
