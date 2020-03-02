@@ -35,7 +35,7 @@ Adds a custom pickup to the pickup list. The API will automatically detect any p
 MinimapAPI:AddIcon(id, Sprite, string animationName, number frame, (optional) Color color)
 ```
 * Adds a custom icon to the icon list, using the above parameters.
-* id is for identifying this icon. You would input this into the Icon parameter of `MinimapAPI:AddPickup`. **The ID must be unique!**
+* id is for identifying this icon. You would input this into the Icon parameter of `MinimapAPI:AddPickup`. **The ID must be unique to other icons!**
 * If Sprite isn't provided, MinimapAPI will use the small minimap sprite.
 * If animationName and frame aren't provided, the API will not perform any functions on Sprite, requiring you to animate it.
 * If frame isn't provided, 0 is used as the default.
