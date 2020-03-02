@@ -34,4 +34,4 @@ Returns the room's clear status.
 ```lua
 room:GetAdjacentRooms()
 ```
-Returns a table containing all rooms adjacent to this
+Returns a table containing all rooms adjacent to this. This does not account for touching [rooms that aren't grid aligned](https://github.com/TazTxUK/MinimapAPI/wiki/If-rooms-aren't-aligned).
