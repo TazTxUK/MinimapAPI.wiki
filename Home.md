@@ -18,3 +18,5 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 [If rooms are not grid aligned](https://github.com/TazTxUK/MinimapAPI/wiki/If-rooms-aren't-aligned)
 
 [For integrating MinimapAPI into a standalone mod](https://github.com/TazTxUK/MinimapAPI/wiki/Integrating-MinimapAPI-into-a-standalone-mod)
+
+![That's a spicy meatball](https://imgur.com/k2Mr7fp)
