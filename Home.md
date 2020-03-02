@@ -19,4 +19,4 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 
 [For integrating MinimapAPI into a standalone mod](https://github.com/TazTxUK/MinimapAPI/wiki/Integrating-MinimapAPI-into-a-standalone-mod)
 
-![That's a spicy meatball](https://imgur.com/k2Mr7fp)
+![That's a spicy meatball](https://i.imgur.com/CEzqDIm.jpg)
