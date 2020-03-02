@@ -7,7 +7,12 @@ This will return nil if the player's position does not match up to any room.
 ```lua
 MinimapAPI:GetRoom(Vector position)
 ```
-Returns the room at the given position.
+This will return the room if the given position matches its top left ONLY.
+
+```lua
+MinimapAPI:GetRoomAtPosition(Vector position)
+```
+This will return a room if it occupies the space given. This includes the bottom right of large rooms.
 
 ```lua
 MinimapAPI:GetRoomByID(id)
