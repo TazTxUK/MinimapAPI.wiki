@@ -17,6 +17,8 @@ MinimapAPI:AddPickup{
 
 Adds a custom pickup to the pickup list. The API will automatically detect any pickup with the attributes given above in the current room and display the associated IconID on the minimap.
 
+**The ID of the pickup MUST be unique!**
+
 * ID is any value that is used to identify this pickup.
 * Icon is the id of any icon that is used to display the pickup on the minimap (See `MinimapAPI.AddIcon` and IconIDs section under Data)
   * Icon can also be a table of the form `{sprite=...,anim=...,frame=...,Color=(optional)...}`. This will add the icon to the list and apply it to the pickup straight away. If sprite isn't provided, the default small minimap sprite will be used instead. If anim and frame aren't provided, the API will not perform any functions on the sprite, requiring you to animate it. Color is multiplied onto the sprite, and is optional.
