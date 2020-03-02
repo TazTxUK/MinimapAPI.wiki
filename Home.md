@@ -15,4 +15,6 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
 
+[If rooms are not grid aligned](https://github.com/TazTxUK/MinimapAPI/wiki/If-rooms-aren't-aligned)
+
 [For integrating MinimapAPI into a standalone mod](https://github.com/TazTxUK/MinimapAPI/wiki/Integrating-MinimapAPI-into-a-standalone-mod)
