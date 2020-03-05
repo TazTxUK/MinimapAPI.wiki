@@ -24,8 +24,14 @@ The file scripts/minimapapi/version.lua contains a string pertaining to the curr
 ```lua
 MinimapAPI.Version = "myCoolMod"
 ```
+## 4. (Optional) Prevent crash failsafe
 
-## 4. (Optional) If your mod has save data
+MinimapAPI has a built in failsafe; it will crash whenever the animations haven't loaded properly. If you want to prevent this you must have this line in your code (it must execute before MC_POST_GAME_STARTED)
+```lua
+MinimapAPI.CrashOnBadLoad = false
+```
+
+## 5. (Optional) If your mod has save data
 
 Stop MinimapAPI from writing to your save with the following:
 ```lua
@@ -62,7 +68,7 @@ mySuperCoolMod:AddCallback(
 
 ```
 
-## 5. Credit your bois
+## 6. Credit your bois
 We can't force you, but it'd be nice if you did.
 
 _- Taz and Wofsauge_
