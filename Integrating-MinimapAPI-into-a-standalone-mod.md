@@ -22,6 +22,8 @@ end
 
 This API is built so that multiple mods can have it built in and everything still works. But only one version will load in, and you should only change crucial MinimapAPI functions if your version loaded in.
 
+**Currently, the workshop version will always load first.** (Unless your mod has exclamation marks before its name)
+
 The file scripts/minimapapi/version.lua contains a string pertaining to the current version (or branch) of the API. You should change this to be something else, for example
 ```lua
 MinimapAPI.Version = "myCoolMod"
