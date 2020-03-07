@@ -33,6 +33,11 @@ Adds a custom pickup to the pickup list. The API will automatically detect any p
 * IconGroup (typically a string, but can be any value). If two or more icons are of the same icon group, and both want to be displayed, only the one with the highest priority will be shown. (For a list, see IconGroups under Data)
 * Priority is a number. Icons with higher priorities will be displayed over other icons. Default = 13000
 
+Example:
+```lua
+MinimapAPI:AddPickup("PillWhiteYellow","PillWhiteYellow",5,70,PillColor.PILL_WHITE_YELLOW,MinimapAPI.PickupNotCollected,"pills",6100)
+```
+
 ### Adding Custom Icons
 
 ```lua
