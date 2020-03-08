@@ -14,7 +14,7 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 * [Adding Pickups and Icons](https://github.com/TazTxUK/MinimapAPI/wiki/Adding-Pickups-and-Icons)
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
-* [Testing Functions]()
+* [Testing Functions](https://github.com/TazTxUK/MinimapAPI/wiki/Testing-Functions)
 
 [If rooms are not grid aligned](https://github.com/TazTxUK/MinimapAPI/wiki/If-rooms-aren't-aligned)
 
