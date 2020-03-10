@@ -22,11 +22,6 @@ room.ID
 * An arbitrary value that uniquely identifies this room.
 
 ```lua
-room.ID
-```
-* An arbitrary value that uniquely identifies this room.
-
-```lua
 room.Shape
 ```
 * The RoomShape of the room. This might not be a number for custom room shapes.
