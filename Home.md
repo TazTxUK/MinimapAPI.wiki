@@ -7,7 +7,7 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
   * [Removing Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Remove-Rooms)
   * [Getting Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Getting-Rooms)
   * [Room Functions](https://github.com/TazTxUK/MinimapAPI/wiki/Room-Functions)
-  * Modifying Room Attributes (TODO)
+  * [Room Fields](https://github.com/TazTxUK/MinimapAPI/wiki/Room-Fields)
 * [Custom Callbacks](https://github.com/TazTxUK/MinimapAPI/wiki/Custom-Callbacks)
 * [Player Position](https://github.com/TazTxUK/MinimapAPI/wiki/Player-Position)
 * [Useful Map Functions](https://github.com/TazTxUK/MinimapAPI/wiki/Useful-Map-Positional-Functions)
