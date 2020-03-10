@@ -4,17 +4,6 @@
 
 ```lua
 MinimapAPI:AddPickup(id, Icon, EntityType, number variant, number subtype, function, icongroup, number priority)
---or
-MinimapAPI:AddPickup{
-	ID = --any
-	Icon = --Icon
-	Type = --EntityType
-	Variant = --number variant
-	SubType = --number subtype
-	Call = --function
-	IconGroup = --any
-	Priority = --number
-}
 ```
 
 Adds a custom pickup to the pickup list. The API will automatically detect any pickup with the attributes given above in the current room and display the associated IconID on the minimap.
