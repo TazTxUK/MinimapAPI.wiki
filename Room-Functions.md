@@ -29,6 +29,11 @@ room:IsClear()
 ```
 Returns the room's clear status.
 
+```lua
+room:Remove()
+```
+Removes the room from the minimap and returns it.
+
 ## Positional
 
 ```lua
