@@ -19,6 +19,11 @@ MinimapAPI:GetRoomAtPosition(Vector position)
 This will return a room if it occupies the space given. This includes the bottom right of large rooms.
 
 ```lua
+MinimapAPI:GetRoomByIdx(GridIndex index)
+```
+Returns one room in the level with the given RoomDescriptor GridIndex.
+
+```lua
 MinimapAPI:GetRoomByID(id)
 ```
 Returns one room in the level with the given ID.
