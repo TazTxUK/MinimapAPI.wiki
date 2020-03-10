@@ -1,5 +1,7 @@
 **NOTE:** A room's "position" is a vector representation of the a RoomDescriptor's GridIndex. You can convert a grid index to a vector and vice versa using `MinimapAPI:GridIndexToVector(GridIndex)` and `MinimapAPI:GridVectorToIndex(Vector position)`
 
+
+
 ```lua
 MinimapAPI:GetCurrentRoom()
 ```
