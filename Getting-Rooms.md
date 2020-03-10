@@ -28,3 +28,12 @@ MinimapAPI:GetRoomByID(id)
 ```
 Returns one room in the level with the given ID.
 *So don't add more than one room with the same ID.*
+
+```lua
+for _,room in ipairs(MinimapAPI.Level) do
+    if room.DisplayFlags > 0 then
+        print("This room is visible!")
+    end
+end
+```
+An example of a function iterating through all rooms.
