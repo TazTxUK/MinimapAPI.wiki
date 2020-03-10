@@ -1,3 +1,5 @@
+**NOTE:** If you add a pickup or icon with the same ID as one that already exists, it will REPLACE the existing one.
+
 ### Adding Custom Pickups
 
 ```lua
