@@ -1,4 +1,4 @@
-While custom room shapes aren't technically part of the API yet, they can still be added by changing the API's data tables.
+While custom room shapes aren't technically part of the API yet, they can still be added by changing the API's data tables. (A function is planned for the master branch, and is already implemented in the experimental branch)
 
 First, you must create the room's sprites and animations. There should be two sprites (small map and large map) for each state: **Unvisited**, **Semivisited** (Left room without clearing it), **Visited** and **Current**. If your room matches the size of any other room (eg 2x1), make sure that the crop x and crop y match the size of the base room (this is important for bounded map culling).
 
