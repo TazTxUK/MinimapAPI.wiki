@@ -3,7 +3,7 @@ First, you must create the room's sprites and animations. There should be two sp
 
 For examples on spriting rooms, see **gfx/ui/minimap1.png** in the game's resources, and **gfx/ui/minimapapi/custom_minimap1.png** in MinimapAPI's mod folder.
 
-## New Method (Version 1.9, not on workshop yet)
+## New Method (Version 1.9, not yet on the Steam Workshop)
 
 ```lua
 MinimapAPI:AddRoomShape(id, small_anims, large_anims, Vector gridpivot, Vector gridsize, array<Vector> positions, array<Vector> iconpositions, Vector iconpositioncenter)
