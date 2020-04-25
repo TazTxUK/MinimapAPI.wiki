@@ -54,7 +54,7 @@ room.Hidden
 ```lua
 room.Color
 ```
-* A Color object that is applied to the room when it is rendered. This can be nil, in which the default color, white will be used instead.
+* A Color object that is applied to the room when it is rendered. If this is nil, the default color specified by the config is used instead.
 
 ```lua
 room.DisplayFlags
