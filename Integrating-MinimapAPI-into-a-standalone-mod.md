@@ -65,7 +65,4 @@ mySuperCoolMod:AddCallback(
 
 ```
 
-## 5. Credit your bois
-We can't force you, but it'd be nice if you did.
-
-_- Taz and Wofsauge_
+You don't have to add credit but if you do, you should name **Taz** and **Wofsauge**.
