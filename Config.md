@@ -6,6 +6,8 @@ MinimapAPI:GetConfig(configOption)
 ```
 * **configOption** can be Disable, DisplayOnNoHUD, OverrideLost, etc.
 
+## Config Options
+
 ```lua
 MinimapAPI.Config.Disable
 ```
