@@ -6,3 +6,5 @@ The following functions are for rooms which are not lined up like the vanilla ga
 MinimapAPI:IsPositionFreeNoAlign(Vector position, RoomShape roomshape (optional))
 ```
 Gets whether the position given is free for the room shape given (or a 1x1 room if its not given).
+
+**TODO:** Implement more functions.
