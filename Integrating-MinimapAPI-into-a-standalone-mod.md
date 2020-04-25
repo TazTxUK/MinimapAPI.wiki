@@ -15,7 +15,7 @@ This should be so that the resources folder of MinimapAPI is in the top director
 Using the following code:
 ```lua
 require("scripts.minimapapi.init")
--- This version has loaded!
+local MinimapAPI = require("scripts.minimapapi")
 ```
 
 ## 3. Set the version of MinimapAPI
