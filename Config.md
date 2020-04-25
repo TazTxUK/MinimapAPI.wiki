@@ -2,9 +2,9 @@ If you want to achieve the effect of a certain config option via code without ad
 
 To get a config option taking into account any overrides, use
 ```lua
-MinimapAPI:GetConfig(configOption)
+MinimapAPI:GetConfig(string configOption)
 ```
-* **configOption** can be Disable, DisplayOnNoHUD, OverrideLost, etc.
+* **configOption** can be "Disable", "DisplayOnNoHUD", "OverrideLost", etc.
 
 ## Config Options
 
