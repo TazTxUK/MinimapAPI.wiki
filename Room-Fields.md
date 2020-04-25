@@ -60,7 +60,7 @@ room.Color
 room.DisplayFlags
 ```
 * Bitflags that match the behaviour of RoomDescriptor's DisplayFlags.
-
+* **WARNING!** This does not take into account values from DisplayFlags callbacks. Use `room:GetDisplayFlags()` instead.
 
 ```lua
 room.AdjacentDisplayFlags
