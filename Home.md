@@ -6,6 +6,7 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 * GitHub master branch is at version **1.9e** (in development)
 * GitHub experimental branch is at version **1.9e**
 
+
 * Rooms
   * [Adding Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Add-Rooms)
   * [Removing Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Remove-Rooms)
