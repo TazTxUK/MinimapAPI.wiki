@@ -31,7 +31,7 @@ Returns one room in the level with the given ID.
 
 ```lua
 for _,room in ipairs(MinimapAPI.Level) do
-    if room.DisplayFlags > 0 then
+    if room:GetDisplayFlags() > 0 then
         print("This room is visible!")
     end
 end
