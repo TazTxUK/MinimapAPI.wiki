@@ -4,9 +4,11 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 
 The workshop is at version **1.8**
 
-GitHub master branch is at version **1.9e** (in development)
+GitHub master branch is at version **1.9b** (in development)
 
-GitHub experimental branch is at version **1.9e**
+GitHub experimental branch is at version **1.9b**
+
+(a = alpha, b = beta, e = experimental)
 
 * Rooms
   * [Adding Rooms](https://github.com/TazTxUK/MinimapAPI/wiki/Add-Rooms)
