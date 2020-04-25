@@ -1,12 +1,10 @@
-**This page is for those who want to add Minimap API into their mod files so that it does not require the workshop version.**
-
-Do **NOT** make MinimapAPI non-global or change the key of its global table.
+**This page is for those who want to add Minimap API into their mod files so that it does not require the workshop version. You must do this if you want to guarantee that the end user has MinimapAPI.**
 
 ## 1. Copy the files from this git into your mod
 
 (Excluding the top most main.lua, README.md and .gitignore)
 
-We recommend making a fork or cloning if you're going to modify code.
+I recommend making a fork or cloning if you're going to modify code, but you should try to avoid modifying any functions or tables from directly within your branch's map api script files.
 
 This should be so that the resources folder of MinimapAPI is in the top directory of your mod, with metadata.xml.
 
