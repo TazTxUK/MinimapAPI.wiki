@@ -14,10 +14,8 @@ This should be so that the resources folder of MinimapAPI is in the top director
 
 Using the following code:
 ```lua
-if require("scripts.minimapapi.init") then
-  -- This version has loaded!
-  -- This if statement will not be true if another version of MinimapAPI loaded in first
-end
+require("scripts.minimapapi.init")
+-- This version has loaded!
 ```
 
 ## 3. Set the version of MinimapAPI
