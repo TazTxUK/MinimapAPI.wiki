@@ -26,6 +26,8 @@ The file scripts/minimapapi/version.lua contains a string pertaining to the curr
 ```lua
 MinimapAPI.Version = "myCoolMod"
 ```
+You shouldn't change the ReleaseVersion value.
+
 ## 4. (Optional) If your mod has save data
 
 Stop MinimapAPI from writing to your save with the following:
