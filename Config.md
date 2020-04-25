@@ -1,3 +1,5 @@
+**If you want to achieve the effect of a certain config option via code without adding it to the user's saved config, use `MinimapAPI.OverrideConfig.DisplayOnNoHUD = true --for example` **
+
 ```lua
 MinimapAPI.Config.Disable
 ```
