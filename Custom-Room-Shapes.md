@@ -1,3 +1,10 @@
+
+First, you must create the room's sprites and animations. There should be two sprites (small map and large map) for each state: **Unvisited**, **Semivisited** (Left room without clearing it), **Visited** and **Current**. If your room matches the size of any other room (eg 2x1), make sure that the crop x and crop y match the size of the base room (this is important for bounded map culling).
+
+For examples on spriting rooms, see **gfx/ui/minimap1.png** in the game's resources, and **gfx/ui/minimapapi/custom_minimap1.png** in MinimapAPI's mod folder.
+
+## New Method
+
 ```lua
 MinimapAPI:AddRoomShape(id, small_anims, large_anims, Vector gridpivot, Vector gridsize, array<Vector> positions, array<Vector> iconpositions, Vector iconpositioncenter)
 ```
@@ -10,11 +17,7 @@ MinimapAPI:AddRoomShape(id, small_anims, large_anims, Vector gridpivot, Vector g
 * **iconpositions** is the same as above, but for icons. (0,0) is the top left of the room, (0.5,0.5) is the bottom right of the top left room. (1,0) would be one room to the right and so on.
 * **iconpositioncenter** is a Vector. It represents the position of an icon if there is only one icon in the room. Ideally, this should be in the center of the room.
 
-## Old method (Deprecated, but still works.)
-
-First, you must create the room's sprites and animations. There should be two sprites (small map and large map) for each state: **Unvisited**, **Semivisited** (Left room without clearing it), **Visited** and **Current**. If your room matches the size of any other room (eg 2x1), make sure that the crop x and crop y match the size of the base room (this is important for bounded map culling).
-
-For examples on spriting rooms, see **gfx/ui/minimap1.png** in the game's resources, and **gfx/ui/minimapapi/custom_minimap1.png** in MinimapAPI's mod folder.
+## Old method
 
 Once that has been created, create the sprite in lua:
 ```lua
