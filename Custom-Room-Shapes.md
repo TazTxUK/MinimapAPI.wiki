@@ -19,7 +19,7 @@ MinimapAPI:AddRoomShape(id, small_anims, large_anims, Vector gridpivot, Vector g
 
 ## Old Method (Before Version 1.9)
 
-Once that has been created, create the sprite in lua:
+Once the above pngs have been created, create the sprite in lua:
 ```lua
 local custommapsmall = Sprite()
 custommapsmall:Load("gfx/mymod/custommapsmall.anm2", true)
