@@ -24,7 +24,8 @@ MinimapAPI:AddRoomShape(
   optional array<DoorSlot> doorslots
 )
 ```
-* **id** is any value used to identify the shape. Used as the value for Shape when adding a room. It is recommended you use a string, but numbers or even tables can be used instead.
+* **id** is any value used to identify the shape. Used as the value for Shape when adding a room. It is recommended you use a unique string, but numbers or even tables can be used instead.
+
 
 * **small_anims** represents the sprites to be used for the room on the minimap (when small) and should be a table that contains four animation tables like this: {sprite=(a sprite object),anim=(a string with the name of an animation),frame=(the frame number)}. The **small_anims** table must be laid out like so: {RoomUnvisited=(anim table),RoomVisited=(anim table),RoomCurrent=(anim table),RoomSemivisited=(anim table)}.
 * **large_anims** is the same as small_anims but for large sprites.
