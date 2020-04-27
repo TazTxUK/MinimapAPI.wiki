@@ -1,3 +1,4 @@
+**This custom room shape function was introduced in Version 1.9.** If you are using an integrated version of the API from before 27 April 2020, you will not have this feature. 
 
 First, you must create the room's sprites and animations. There should be two sprites (small map and large map) for each state: **Unvisited**, **Semivisited** (Left room without clearing it), **Visited** and **Current**. If your room matches the size of any other room (eg 2x1), make sure that the crop x and crop y match the size of the base room (this is important for bounded map culling).
 
