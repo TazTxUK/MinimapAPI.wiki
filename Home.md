@@ -27,6 +27,7 @@ GitHub master branch is at version **1.9 beta**
 
 [For integrating MinimapAPI into a standalone mod](https://github.com/TazTxUK/MinimapAPI/wiki/Integrating-MinimapAPI-into-a-standalone-mod)
 
+![](https://i.imgur.com/2Ah79E8.jpg)
 ![That's a spicy meatball](https://i.imgur.com/CEzqDIm.jpg)
 ![Shapes](https://i.imgur.com/ST3xqvT.jpg)
 ![Colors](https://i.imgur.com/nhYGMS1.jpg)
