@@ -9,6 +9,7 @@ For examples on spriting rooms, see **gfx/ui/minimap1.png** in the game's resour
 MinimapAPI:AddRoomShape(id, small_anims, large_anims, Vector gridpivot, Vector gridsize, array<Vector> positions, array<Vector> iconpositions, Vector iconpositioncenter, array<Vector> adjacentcoords, array<DoorSlot> doorslots)
 ```
 * **id** is any value used to identify the shape. Used as the value for Shape when adding a room. It is recommended you use a string, but numbers or even tables can be used instead.
+
 * **small_anims** represents the sprites to be used for the room on the minimap (when small) and should be a table that contains four animation tables like this: {sprite=(a sprite object),anim=(a string with the name of an animation),frame=(the frame number)}. The **small_anims** table must be laid out like so: {RoomUnvisited=(anim table),RoomVisited=(anim table),RoomCurrent=(anim table),RoomSemivisited=(anim table)}.
 * **large_anims** is the same as small_anims but for large sprites.
 * **gridpivot** is the "top left" position of the room shape. It should always be (0,0) unless the room does not occupy the top left of its own bounding box (for example, an LTL room).
