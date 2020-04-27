@@ -9,7 +9,20 @@ For examples on spriting rooms, see **gfx/ui/minimap1.png** in the game's resour
 If you do not understand any of the arguments below or how to use them, check out the data file for MinimapAPI to see what values are set for other rooms `scripts/minimapapi/data.lua`
 
 ```lua
-MinimapAPI:AddRoomShape(id, small_anims, large_anims, Vector gridpivot, Vector gridsize, array<Vector> positions, array<Vector> iconpositions, Vector iconpositioncenter, array<Vector> largeiconpositions, Vector largeiconpositioncenter, array<Vector> adjacentcoords, array<DoorSlot> doorslots)
+MinimapAPI:AddRoomShape(
+  id,
+  small_anims,
+  large_anims,
+  Vector gridpivot,
+  Vector gridsize,
+  array<Vector> positions,
+  array<Vector> iconpositions,
+  Vector iconpositioncenter,
+  array<Vector> largeiconpositions,
+  Vector largeiconpositioncenter,
+  array<Vector> adjacentcoords,
+  optional array<DoorSlot> doorslots
+)
 ```
 * **id** is any value used to identify the shape. Used as the value for Shape when adding a room. It is recommended you use a string, but numbers or even tables can be used instead.
 
