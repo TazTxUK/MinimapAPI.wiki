@@ -5,10 +5,11 @@ MinimapAPI:AddMapFlag(
   function condition,
   Sprite sprite,
   string animName,
-  number animFrame
+  (number or function) animFrame
 )
 ```
 
 * **id** is a unique id used to identify the level flag icon.
 * **condition** is a function that returns true if the icon should show.
-* The remaining arguments are the sprite, animation name and frame of the icon.
+* The **sprite**, **animName** and **animFrame** represent which animation and which frame of animation the map should show.
+  * **animFrame** can also be a function which returns a number.
