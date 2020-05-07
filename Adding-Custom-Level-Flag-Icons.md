@@ -1,6 +1,11 @@
 This feature was implemented by [SweetMNM](https://github.com/SweetMNM).
 ```lua
-MinimapAPI:AddMapFlag(any id, function condition, Sprite sprite, string animName, number animFrame)
+MinimapAPI:AddMapFlag(
+  any id,
+  function condition,
+  Sprite sprite,
+  string animName,
+  number animFrame)
 ```
 
 * **id** is a unique id used to identify the level flag icon.
