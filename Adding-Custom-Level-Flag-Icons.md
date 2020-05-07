@@ -5,7 +5,8 @@ MinimapAPI:AddMapFlag(
   function condition,
   Sprite sprite,
   string animName,
-  number animFrame)
+  number animFrame
+)
 ```
 
 * **id** is a unique id used to identify the level flag icon.
