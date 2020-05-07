@@ -13,6 +13,7 @@ The wiki is only correct if you have the latest version of MinimapAPI from GitHu
 * [Useful Map Functions](https://github.com/TazTxUK/MinimapAPI/wiki/Useful-Map-Positional-Functions)
 * [Custom Room Shapes](https://github.com/TazTxUK/MinimapAPI/wiki/Custom-Room-Shapes)
 * [Adding Pickups and Icons](https://github.com/TazTxUK/MinimapAPI/wiki/Adding-Pickups-and-Icons)
+* [Adding Level Flag Icons](https://github.com/TazTxUK/MinimapAPI/wiki/Adding-Custom-Level-Flag-Icons)
 * [Config Documentation](https://github.com/TazTxUK/MinimapAPI/wiki/Config)
 * [Data Tables](https://github.com/TazTxUK/MinimapAPI/wiki/Data)
 * [Testing Functions](https://github.com/TazTxUK/MinimapAPI/wiki/Testing-Functions)
