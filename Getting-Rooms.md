@@ -30,10 +30,10 @@ Returns one room in the level with the given ID.
 *So don't add more than one room with the same ID.*
 
 ```lua
-for _,room in ipairs(MinimapAPI.Level) do
+for _,room in ipairs(MinimapAPI:GetLevel()) do
     if room:GetDisplayFlags() > 0 then
         print("This room is visible!")
     end
 end
 ```
-An example of a function iterating through all rooms.
+An example of a function iterating through all rooms of the current dimension.
