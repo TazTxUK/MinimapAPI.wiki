@@ -2,7 +2,7 @@ This is the wiki/documentation for MinimapAPI.
 
 The wiki is only correct if you have the latest version of MinimapAPI from GitHub (not the workshop!)
 
-IsaacScript also provides an up-to-date documentation of available functions of the MinimapAPI here: [MinimapAPI IsaacScript Package](https://github.com/IsaacScript/isaacscript/blob/main/packages/isaac-typescript-definitions/src/types/mods/MinimapAPI.d.ts)
+**IsaacScript** also provides an up-to-date documentation of available functions of the MinimapAPI here: [MinimapAPI IsaacScript Package](https://github.com/IsaacScript/isaacscript/blob/main/packages/isaac-typescript-definitions/src/types/mods/MinimapAPI.d.ts)
 
 
 * Rooms
